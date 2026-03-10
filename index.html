@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+
+</head>
+<style>
+  .font-indie {
+    font-family: 'Indie Flower', cursive;
+  font-weight: bold;            
+  font-size: 50px;                 
+  text-shadow: 0.5px 0.5px 0 #000;     
+}
+</style>
+<body class="bg-orange-50 font-indie ">
+
+<!-- Navbar -->
+
+<nav class="fixed top-0 left-0 w-full bg-yellow-700 text-white p-4 z-50">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center">
+<img src="https://esraa-qurany.github.io/chocotini/images/logo.png" class="w-50">
+<ul class="flex gap-6 text-lg">
+
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#">Team</a></li>
+<li><a href="#">Impact</a></li>
+<li><a href="#">Order</a></li>
+
+</ul>
+
+</div>
+
+</nav>
+
+<!-- Hero Section -->
+<section class="h-screen bg-cover bg-center relative"
+style="background-image: url('background.png');">
+<div class="relative max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center h-full px-6">
+
+<div>
+<img src="images/jar.png" class="w-full">
+</div>
+
+<div class="text-yellow-800 text-xl space-y-4 text-center ">
+
+<p>A new taste... a new sensation...</p>
+<p>A small step towards experiencing it...</p>
+<p>Great pleasure in every spoonful...</p>
+
+<p class="underline text-2xl font-bold">
+Ready for a surprise?!
+</p>
+</div>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="bg-white py-16 ">
+    
+    <div class="flex items-center justify-center my-10 gap-4">
+        <div class="flex-grow h-[2px] bg-[#5d331a] max-w-[150px]"></div>
+        <h2 class="text-4xl text-yellow-800 lowercase" style="font-family: 'Comic Sans MS', cursive;">
+            About
+        </h2>
+        <div class="flex-grow h-[2px] bg-[#5d331a] max-w-[150px]"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        </div>
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-8">
+    <div class="md:w-1/2 text-left">
+      <p class="text-2xl" style="font-family: 'Indie Flower', cursive;">
+        Who are we?
+        We are working on producing a healthy date seed spread, completely free of hydrogenated ingredients, with 50% less sugar than any other spread on the market. We have crafted a healthy alternative packed with nutrients and balanced nutrition without compromising on taste.
+      </p>
+      <p class="text-2xl" style="font-family: 'Indie Flower', cursive;">
+        How does the manufacturing process work?
+        1 Date seed collecting from date factories.
+        2 Date seed grinding & roasting.
+        3 Spread manufacturing.
+        4 Spread packaging & distributing.
+      </p>
+
+    </div>
+
+    <div class="md:w-1/2 grid grid-cols-2 gap-6 ">
+      <img src="chicotini.jpeg" alt="Chocotini 1" class="w-full rounded-lg">
+      <img src="tini.jpeg" alt="Chocotini 2" class="w-full rounded-lg">
+      <img src="small-chocotini.jpeg" alt="Chocotini 3" class="w-full col-span-2 rounded-lg">
+    </div>
+
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 py-12">
+    
+    <div class="flex items-center justify-center mb-12 gap-4">
+        <div class="flex-grow h-[2px] bg-[#5d331a] max-w-[200px]"></div>
+        <h2 class="text-5xl text-[#5d331a] lowercase font-normal" style="font-family: 'Comic Sans MS', cursive;">
+            Our Team
+        </h2>
+        <div class="flex-grow h-[2px] bg-[#5d331a] max-w-[200px]"></div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+        
+        <div class="bg-yellow-800 text-white p-8 rounded-[30px] w-full md:w-1/3 text-center min-h-[350px] flex flex-col justify-center shadow-xl">
+            <h3 class="text-3xl mb-2 font-normal" style="font-family: 'Comic Sans MS', cursive;">Taghreed A.Elfiky</h3>
+            <p class="text-xl mb-4 font-bold">Founder & CEO</p>
+            <p class="text-sm leading-relaxed">
+                2 years experience in startup Teaching Assistant at faculty of Nutrition & Food Technology of MSA university.
+            </p>
+        </div>
+
+        <div class="w-full md:w-1/3 flex justify-center">
+            <div class="rounded-[10px] overflow-hidden border-2 border-[#5d331a] shadow-2xl">
+                <img src="team.jpeg" alt="Team" class="w-full h-auto object-cover">
+            </div>
+        </div>
+
+        <div class="bg-yellow-800 text-white p-8 rounded-[30px] w-full md:w-1/3 text-center min-h-[350px] flex flex-col justify-center shadow-xl">
+            <h3 class="text-3xl mb-2 font-normal" style="font-family: 'Comic Sans MS', cursive;">Ali Hussein Ali</h3>
+            <p class="text-xl mb-4 font-bold">Co-Founder & COO</p>
+            <p class="text-xs leading-relaxed">
+                Student at the faculty of 3 years experience in startup engineering department of management & machines industry & fast-food restaurants Student at mining and metallurgy Suez university the faculty of engineering department of mining and metallurgy Suez university.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<div class="space-y-4 text-lg">
+
+<h3 class="text-2xl font-bold underline<ul class="list-decimal ml-6 space-y-2">
+</div>
+</div>
+</div>
+</section>
+
+<section class="max-w-7xl mx-auto px-4 py-16">
+  
+  <div class="flex items-center justify-center mb-16 gap-6">
+    <div class="flex-grow h-[3px] bg-[#5d331a] max-w-[250px]"></div>
+    <h2 class="text-6xl text-[#5d331a] font-normal lowercase" style="font-family: 'Comic Sans MS', cursive;">
+      competitions
+    </h2>
+    <div class="flex-grow h-[3px] bg-[#5d331a] max-w-[250px]"></div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+    <div class="bg-[#5d331a] p-5 rounded-[40px] flex flex-col items-center shadow-2xl">
+      <div class="w-full h-64 overflow-hidden rounded-[10px] mb-6 border-2 border-white/20">
+        <img src="stars.png" alt="STARS" class="w-full h-full object-cover">
+      </div>
+      <div class="text-white text-center px-4">
+        <span class="text-4xl mb-3 block">🥇</span>
+        <p class="text-2xl leading-snug font-medium" style="font-family: 'Comic Sans MS', cursive;">
+          First place in the STARS competition in cooperation with Hayat Library
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#5d331a] p-5 rounded-[40px] flex flex-col items-center shadow-2xl">
+      <div class="w-full h-64 overflow-hidden rounded-[10px] mb-6 border-2 border-white/20">
+        <img src="المؤتمر الدولي للمناخ.png" alt="Top 10" class="w-full h-full object-cover">
+      </div>
+      <div class="text-white text-center px-4">
+        <span class="text-4xl mb-3 block">🏆</span>
+        <p class="text-2xl leading-snug font-medium" style="font-family: 'Comic Sans MS', cursive;">
+          The project was selected as one of the top 10 projects to be honored at the
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#5d331a] p-5 rounded-[40px] flex flex-col items-center shadow-2xl">
+      <div class="w-full h-64 overflow-hidden rounded-[10px] mb-6 border-2 border-white/20">
+        <img src="icealex.jpg" alt="ICEALEX" class="w-full h-full object-cover">
+      </div>
+      <div class="text-white text-center px-4">
+        <span class="text-4xl mb-3 block">🥈</span>
+        <p class="text-2xl leading-snug font-medium" style="font-family: 'Comic Sans MS', cursive;">
+          Second place in the ICEALEX Startups of Africa competition
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#5d331a] p-5 rounded-[40px] flex flex-col items-center shadow-2xl">
+      <div class="w-full h-64 overflow-hidden rounded-[10px] mb-6 border-2 border-white/20">
+        <img src="ispark.jpg" alt="ICEALEX" class="w-full h-full object-cover">
+      </div>
+      <div class="text-white text-center px-4">
+        <span class="text-4xl mb-3 block">🥈</span>
+        <p class="text-2xl leading-snug font-medium" style="font-family: 'Comic Sans MS', cursive;">
+          Second place in the ICEALEX Startups of Africa competition
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#5d331a] p-5 rounded-[40px] flex flex-col items-center shadow-2xl">
+      <div class="w-full h-64 overflow-hidden rounded-[10px] mb-6 border-2 border-white/20">
+        <img src="choco.png" alt="ICEALEX" class="w-full h-full object-cover">
+      </div>
+      <div class="text-white text-center px-4">
+        <span class="text-4xl mb-3 block">🥈</span>
+        <p class="text-2xl leading-snug font-medium" style="font-family: 'Comic Sans MS', cursive;">
+          Second place in the ICEALEX Startups of Africa competition
+        </p>
+      </div>
+    </div>
+
+<div class="bg-[#5d331a] p-5 rounded-[40px] flex flex-col items-center shadow-2xl">
+      <div class="w-full h-64 overflow-hidden rounded-[10px] mb-6 border-2 border-white/20">
+        <img src="طموح.png" alt="ICEALEX" class="w-full h-full object-cover">
+      </div>
+      <div class="text-white text-center px-4">
+        <span class="text-4xl mb-3 block">🥈</span>
+        <p class="text-2xl leading-snug font-medium" style="font-family: 'Comic Sans MS', cursive;">
+          Second place in the ICEALEX Startups of Africa competition
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="py-16 bg-[#fdfcfb]">
+    <div class="flex items-center justify-center mb-16 gap-4 px-4">
+        <div class="flex-grow h-[2px] bg-[#5d331a] max-w-[150px] md:max-w-[250px]"></div>
+        <h2 class="text-5xl text-[#5d331a] lowercase font-normal" style="font-family: 'Comic Sans MS', cursive;">
+            Reviews
+        </h2>
+        <div class="flex-grow h-[2px] bg-[#5d331a] max-w-[150px] md:max-w-[250px]"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 columns-1 md:columns-3 gap-8 space-y-8">
+        
+        <div class="break-inside-avoid">
+            <img src="review-1.png" alt="Review" class="w-full rounded-2xl shadow-lg border border-gray-100 hover:scale-105 transition-transform duration-300">
+        </div>
+
+        <div class="break-inside-avoid md:mt-12">
+            <img src="review-2.jpeg" alt="Review" class="w-full rounded-2xl shadow-lg border border-gray-100 hover:scale-105 transition-transform duration-300">
+        </div>
+
+        <div class="break-inside-avoid">
+            <img src="review-3.jpeg" alt="Review" class="w-full rounded-2xl shadow-lg border border-gray-100 hover:scale-105 transition-transform duration-300">
+        </div>
+
+        <div class="break-inside-avoid">
+            <img src="review-4.jpeg" alt="Review" class="w-full rounded-2xl shadow-lg border border-gray-100 hover:scale-105 transition-transform duration-300">
+        </div>
+
+    </div>
+</section>
+
+<section class="bg-white py-16 px-4 md:px-20 flex flex-col md:flex-row items-center justify-between gap-10">
+    
+    <div class="w-full md:w-1/2 flex justify-center">
+        <div class="rounded-[10px] overflow-hidden shadow-lg max-w-sm md:max-w-md">
+            <img src="happy.jpeg" alt="Chocotini Logo" class="w-full h-auto">
+        </div>
+    </div>
+
+    <div class="w-full md:w-1/2 flex flex-col items-center text-[#5d331a]">
+        <h2 class="text-4xl font-normal mb-6 underline decoration-1 underline-offset-8" style="font-family: 'Comic Sans MS', cursive;">
+            Order Now
+        </h2>
+
+        <div class="w-48 h-48 md:w-64 md:h-64 mb-6">
+            <img src="qr.png" alt="QR Code" class="w-full h-full object-contain">
+        </div>
+
+        <div class="flex items-center gap-2 text-2xl font-medium mb-8 border-b border-[#5d331a] pb-1">
+            <span><i class="fab fa-whatsapp"></i></span> <p>+201024293166</p>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-[#5d331a] py-4 text-center text-white text-sm md:text-base">
+    <p style="font-family: 'Comic Sans MS', cursive;">
+        Copyright © frontend in IEEE by Eng.Esraa Qurany
+    </p>
+</footer>
+</body>
+</html>
